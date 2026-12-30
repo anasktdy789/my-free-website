@@ -1,6 +1,6 @@
 {
   "name": "AnasKoncepts",
-  "description": "Portfolio and editorial publication by AnasKoncepts focused on Technical SEO, entity architecture, and AI Search (GEO).",
+  "description": "A marketing blog by AnasKoncepts with practical guides on SEO, AI search and content marketing.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
