@@ -17,10 +17,6 @@ export function Hero({ featuredPost, onOpenPost }: HeroProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           {/* Left Typographic Column */}
           <div className="lg:col-span-6 flex flex-col justify-center min-w-0">
-            <p className="text-sm font-medium text-brand mb-4 tracking-tight">
-              Technical SEO &amp; AI Search Publication
-            </p>
-
             <h1 className="font-display text-[clamp(2.25rem,4.6vw,3.75rem)] leading-[1.06] tracking-[-0.03em] font-semibold text-obsidian mb-6">
               Field notes on search architecture and AI discovery.
             </h1>
