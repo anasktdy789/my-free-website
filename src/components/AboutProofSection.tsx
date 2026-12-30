@@ -9,7 +9,7 @@ export function AboutProofSection() {
       <div className="mx-auto max-w-[1200px] px-5 md:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <div className="lg:col-span-6 min-w-0">
-            <p className="text-sm font-medium text-[#C4B5FD] mb-3 tracking-[0.01em]">
+            <p className="text-sm font-medium text-[#DFAC95] mb-3 tracking-[0.01em]">
               About AnasKoncepts
             </p>
             <h2 className="font-display text-[clamp(1.75rem,3.4vw,2.65rem)] font-semibold leading-[1.12] tracking-[-0.02em] text-white mb-5">
@@ -35,7 +35,7 @@ export function AboutProofSection() {
                 key={item.label}
                 className="rounded-2xl bg-obsidian-surface border border-hairline-dark p-6"
               >
-                <p className="font-display text-3xl md:text-[34px] font-semibold tracking-tight text-[#C4B5FD] tabular-nums">
+                <p className="font-display text-3xl md:text-[34px] font-semibold tracking-tight text-[#DFAC95] tabular-nums">
                   {item.value}
                 </p>
                 <p className="mt-2 text-sm font-medium text-white tracking-[0.01em]">

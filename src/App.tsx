@@ -42,9 +42,6 @@ export default function App() {
     );
   }, []);
 
-  const featuredPost =
-    BLOG_POSTS.find((post) => post.featured) ?? BLOG_POSTS[0];
-
   const selectedIndex = selectedPost
     ? BLOG_POSTS.findIndex((post) => post.id === selectedPost.id)
     : -1;
@@ -59,7 +56,7 @@ export default function App() {
       <Navbar />
 
       <main className="flex-1">
-        <Hero featuredPost={featuredPost} onOpenPost={setSelectedPost} />
+        <Hero />
 
         <InsightsSection
           posts={BLOG_POSTS}

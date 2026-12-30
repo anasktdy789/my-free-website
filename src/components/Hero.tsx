@@ -1,13 +1,8 @@
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { BlogPost, HERO_MEDIA, HERO_METRICS } from '../data/content';
+import { HERO_MEDIA, HERO_METRICS } from '../data/content';
 import { EditorialImage } from './EditorialImage';
 
-interface HeroProps {
-  featuredPost: BlogPost;
-  onOpenPost: (post: BlogPost) => void;
-}
-
-export function Hero({ featuredPost, onOpenPost }: HeroProps) {
+export function Hero() {
   return (
     <section
       id="top"
@@ -45,50 +40,37 @@ export function Hero({ featuredPost, onOpenPost }: HeroProps) {
             </div>
           </div>
 
-          {/* Right Visual Showcase Column */}
+          {/* Right Portrait Intro Card */}
           <div className="lg:col-span-6 min-w-0 flex">
-            <button
-              type="button"
-              onClick={() => onOpenPost(featuredPost)}
-              className="group relative w-full min-h-[300px] sm:min-h-[360px] lg:min-h-full aspect-[4/3] lg:aspect-auto rounded-2xl overflow-hidden bg-obsidian text-left border border-hairline cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2"
-              aria-label={`Read featured essay: ${featuredPost.title}`}
+            <a
+              href="#about"
+              className="group relative w-full min-h-[320px] sm:min-h-[360px] lg:min-h-full aspect-square sm:aspect-[4/3] lg:aspect-auto rounded-2xl overflow-hidden bg-obsidian text-left border border-hairline focus-visible:outline-2 focus-visible:outline-offset-2"
+              aria-label="This is me — jump to About section"
             >
               <EditorialImage
                 src={HERO_MEDIA.src}
                 alt={HERO_MEDIA.alt}
-                fallbackLabel="Featured Essay"
-                className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+                fallbackLabel="This is me"
+                className="w-full h-full object-cover object-[50%_18%] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
               />
 
               <div
                 aria-hidden="true"
-                className="absolute inset-0 bg-gradient-to-t from-[#0B0B10]/90 via-[#0B0B10]/30 to-transparent"
+                className="absolute inset-0 bg-gradient-to-t from-[#0B0B10]/85 via-[#0B0B10]/20 to-transparent"
               />
 
-              <div className="absolute inset-x-0 bottom-0 p-6 md:p-7 flex flex-col gap-2">
-                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-white/80">
-                  <span>Featured Essay</span>
-                  <span aria-hidden="true">·</span>
-                  <span>{featuredPost.category}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>{featuredPost.readTime}</span>
-                </div>
-
-                <h2 className="font-display text-xl md:text-2xl font-semibold leading-snug text-white max-w-[34ch]">
-                  {featuredPost.title}
+              <div className="absolute inset-x-0 bottom-0 p-6 md:p-7 flex items-center justify-between gap-3">
+                <h2 className="font-display text-2xl md:text-[28px] font-semibold leading-tight text-white">
+                  This is me
                 </h2>
-
-                <span className="mt-1 inline-flex items-center gap-1.5 text-sm font-medium text-[#DDD6FE] group-hover:text-white transition-colors">
-                  <span>Open reader</span>
-                  <ArrowUpRight
-                    size={16}
-                    strokeWidth={2}
-                    className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
-                </span>
+                <ArrowUpRight
+                  size={22}
+                  strokeWidth={2}
+                  className="text-white/85 group-hover:text-white transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 shrink-0"
+                  aria-hidden="true"
+                />
               </div>
-            </button>
+            </a>
           </div>
         </div>
 

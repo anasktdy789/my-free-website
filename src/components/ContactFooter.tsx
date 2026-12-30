@@ -64,7 +64,7 @@ export function ContactFooter() {
               {/* Direct Contact CTAs */}
               <div className="lg:col-span-6 flex flex-col justify-between gap-8 min-w-0">
                 <div>
-                  <p className="text-sm font-medium text-[#C4B5FD] mb-3 tracking-[0.01em]">
+                  <p className="text-sm font-medium text-[#DFAC95] mb-3 tracking-[0.01em]">
                     Contact
                   </p>
                   <h2 className="font-display text-[clamp(1.75rem,3.4vw,2.6rem)] font-semibold leading-[1.12] tracking-[-0.02em] text-white">
@@ -111,7 +111,7 @@ export function ContactFooter() {
                     <span className="font-mono text-xs sm:text-sm break-all text-left">
                       {CONTACT.email}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-xs font-medium text-[#C4B5FD] shrink-0">
+                    <span className="inline-flex items-center gap-1 text-xs font-medium text-[#DFAC95] shrink-0">
                       {copied ? (
                         <>
                           <Check size={14} />
@@ -207,7 +207,7 @@ export function ContactFooter() {
                   {submitted && (
                     <p
                       role="status"
-                      className="text-xs text-[#DDD6FE] font-medium"
+                      className="text-xs text-[#ECCBB9] font-medium"
                     >
                       Opening your email client with a pre-filled draft to{' '}
                       {CONTACT.email}.

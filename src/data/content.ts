@@ -67,8 +67,8 @@ export const CONTACT = {
 };
 
 export const HERO_MEDIA = {
-  src: '/src/assets/images/hero_search_editorial_1798614858091.jpg',
-  alt: 'Optical glass prism refracting violet light across dark slate stone and crisp white architectural paper',
+  src: '/assets/aistudio/85699F96-1EA8-47B8-BC63-C51BCF920447_b93776f0.PNG',
+  alt: 'Portrait of Anas, founder of AnasKoncepts',
 };
 
 export const BLOG_CATEGORIES: BlogCategory[] = [

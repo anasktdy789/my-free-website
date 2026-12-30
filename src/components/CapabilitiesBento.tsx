@@ -58,7 +58,7 @@ export function CapabilitiesBento() {
                     <span
                       className={`inline-flex items-center justify-center w-11 h-11 rounded-xl ${
                         isWide
-                          ? 'bg-brand/20 text-[#DDD6FE]'
+                          ? 'bg-brand/25 text-[#ECCBB9]'
                           : 'bg-white text-brand border border-hairline'
                       }`}
                     >
@@ -94,7 +94,7 @@ export function CapabilitiesBento() {
                 <div
                   className={`pt-4 border-t text-xs font-medium flex items-center justify-between gap-3 ${
                     isWide
-                      ? 'border-white/12 text-[#DDD6FE]'
+                      ? 'border-white/12 text-[#ECCBB9]'
                       : 'border-hairline text-ink-muted'
                   }`}
                 >

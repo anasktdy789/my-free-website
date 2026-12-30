@@ -224,8 +224,8 @@ export function ArticleModal({
                       >
                         {copiedKey === section.heading ? (
                           <>
-                            <Check size={13} className="text-[#C4B5FD]" />
-                            <span className="text-[#C4B5FD]">Copied</span>
+                            <Check size={13} className="text-[#DFAC95]" />
+                            <span className="text-[#DFAC95]">Copied</span>
                           </>
                         ) : (
                           <>
