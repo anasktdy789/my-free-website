@@ -12,14 +12,15 @@ export function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           {/* Left Typographic Column */}
           <div className="lg:col-span-6 flex flex-col justify-center min-w-0">
-            <h1 className="font-display text-[clamp(2.25rem,4.6vw,3.75rem)] leading-[1.06] tracking-[-0.03em] font-semibold text-obsidian mb-6">
-              Field notes on search architecture and AI discovery.
+            <h1 className="font-display text-[clamp(2.05rem,4vw,3.3rem)] leading-[1.08] tracking-[-0.03em] font-semibold text-obsidian mb-6">
+              I&apos;m the guy who doesn&apos;t believe page speed alone will rank you.
             </h1>
 
             <p className="text-[16px] md:text-[17px] leading-[1.65] text-ink-muted max-w-[54ch] mb-8">
-              AnasKoncepts publishes research-driven essays on Technical SEO,
-              entity graphs, and how modern brands earn lasting citations across
-              Google AI Overviews, Perplexity, and ChatGPT Search.
+              A perfect PageSpeed score won&apos;t rescue a page that doesn&apos;t
+              answer the searcher&apos;s question. Fix what frustrates visitors,
+              then focus on being useful. Here I question marketing myths and
+              share what I learn about SEO, AI search, ads and new updates.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
@@ -45,12 +46,12 @@ export function Hero() {
             <a
               href="#about"
               className="group relative w-full min-h-[320px] sm:min-h-[360px] lg:min-h-full aspect-square sm:aspect-[4/3] lg:aspect-auto rounded-2xl overflow-hidden bg-obsidian text-left border border-hairline focus-visible:outline-2 focus-visible:outline-offset-2"
-              aria-label="This is me — jump to About section"
+              aria-label="I'm Anas K — jump to About section"
             >
               <EditorialImage
                 src={HERO_MEDIA.src}
                 alt={HERO_MEDIA.alt}
-                fallbackLabel="This is me"
+                fallbackLabel="I'm Anas K"
                 className="w-full h-full object-cover object-[50%_18%] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
               />
 
@@ -61,7 +62,7 @@ export function Hero() {
 
               <div className="absolute inset-x-0 bottom-0 p-6 md:p-7 flex items-center justify-between gap-3">
                 <h2 className="font-display text-2xl md:text-[28px] font-semibold leading-tight text-white">
-                  This is me
+                  I&apos;m Anas K
                 </h2>
                 <ArrowUpRight
                   size={22}

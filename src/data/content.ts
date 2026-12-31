@@ -264,24 +264,24 @@ export const BLOG_POSTS: BlogPost[] = [
 
 export const HERO_METRICS: ProofMetric[] = [
   {
-    value: '3.4×',
-    label: 'Organic & AI referral lift',
-    detail: 'Avg. across audited content hubs (12 mo)',
+    value: '3.8×',
+    label: 'Monthly revenue growth',
+    detail: 'A clinic I ran performance marketing for',
   },
   {
-    value: '45+',
-    label: 'Published playbooks',
-    detail: 'Technical SEO, entity & GEO essays',
+    value: '2023',
+    label: 'In digital marketing',
+    detail: 'From on-page SEO to paid ads',
   },
   {
-    value: '<0.8s',
-    label: 'Page load benchmark',
-    detail: 'Lean HTML-first architecture target',
+    value: '7',
+    label: 'Team members managed',
+    detail: 'Video production and graphic design',
   },
   {
-    value: '3 steps',
-    label: 'Audit to citation system',
-    detail: 'Repeatable editorial & technical loop',
+    value: '5',
+    label: 'Ad platforms',
+    detail: 'Meta, Google, LinkedIn, TikTok, Snapchat',
   },
 ];
 
