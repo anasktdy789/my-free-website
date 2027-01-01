@@ -13,14 +13,16 @@ export function Hero() {
           {/* Left Typographic Column */}
           <div className="lg:col-span-6 flex flex-col justify-center min-w-0">
             <h1 className="font-display text-[clamp(2.05rem,4vw,3.3rem)] leading-[1.08] tracking-[-0.03em] font-semibold text-obsidian mb-6">
-              I&apos;m the guy who doesn&apos;t believe page speed alone will rank you.
+              A 100 speed score and a high DA won&apos;t save a weak page.
             </h1>
 
             <p className="text-[16px] md:text-[17px] leading-[1.65] text-ink-muted max-w-[54ch] mb-8">
-              A perfect PageSpeed score won&apos;t rescue a page that doesn&apos;t
-              answer the searcher&apos;s question. Fix what frustrates visitors,
-              then focus on being useful. Here I question marketing myths and
-              share what I learn about SEO, AI search, ads and new updates.
+              Speed scores and authority scores are easy to measure, so
+              marketers often obsess over them. Here I share what I think about
+              SEO, AI search and performance marketing.{' '}
+              <strong className="font-bold text-obsidian">
+                I might be wrong, but I&apos;ll keep testing and learning.
+              </strong>
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
