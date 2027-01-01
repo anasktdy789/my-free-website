@@ -209,6 +209,19 @@ export function ArticleModal({
                   </ul>
                 )}
 
+                {section.afterParagraphs && (
+                  <div className="mt-4 space-y-4">
+                    {section.afterParagraphs.map((paragraph, idx) => (
+                      <p
+                        key={idx}
+                        className="text-[15.5px] leading-[1.72] text-[#272733]"
+                      >
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                )}
+
                 {section.codeSnippet && (
                   <div className="mt-5 rounded-xl overflow-hidden bg-obsidian border border-hairline-dark">
                     <div className="flex items-center justify-between gap-3 px-4 py-2.5 border-b border-hairline-dark">

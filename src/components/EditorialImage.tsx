@@ -5,6 +5,9 @@ interface EditorialImageProps {
   alt: string;
   fallbackLabel: string;
   className?: string;
+  loading?: 'eager' | 'lazy';
+  width?: number;
+  height?: number;
 }
 
 export function EditorialImage({
@@ -12,6 +15,9 @@ export function EditorialImage({
   alt,
   fallbackLabel,
   className = 'w-full h-full object-cover',
+  loading = 'eager',
+  width = 1200,
+  height = 900,
 }: EditorialImageProps) {
   const [failed, setFailed] = useState(false);
 
@@ -33,10 +39,13 @@ export function EditorialImage({
     <img
       src={src}
       alt={alt}
+      width={width}
+      height={height}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}
-      loading="eager"
+      loading={loading}
+      decoding="async"
     />
   );
 }

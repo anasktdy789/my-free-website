@@ -1,13 +1,14 @@
 export type BlogCategory =
   | 'All'
-  | 'AI Search (GEO)'
-  | 'Technical SEO'
-  | 'Content Strategy';
+  | 'SEO & AI Search'
+  | 'Paid Ads'
+  | 'Others';
 
 export interface EssaySection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  afterParagraphs?: string[];
   codeSnippet?: {
     label: string;
     code: string;
@@ -20,6 +21,7 @@ export interface BlogPost {
   date: string;
   readTime: string;
   title: string;
+  metaDescription?: string;
   excerpt: string;
   topics: string[];
   takeaway: string;
@@ -73,189 +75,112 @@ export const HERO_MEDIA = {
 
 export const BLOG_CATEGORIES: BlogCategory[] = [
   'All',
-  'AI Search (GEO)',
-  'Technical SEO',
-  'Content Strategy',
+  'SEO & AI Search',
+  'Paid Ads',
+  'Others',
 ];
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    id: 'geo-entity-citations',
-    category: 'AI Search (GEO)',
-    date: 'May 2025',
-    readTime: '6 min read',
-    title: 'From Blue Links to Citations: Structuring Entities for AI Search',
+    id: 'page-speed-and-seo',
+    category: 'SEO & AI Search',
+    date: 'January 2027',
+    readTime: '2 min read',
+    title: "Page Speed Matters, but It Isn't Everything",
+    metaDescription:
+      "A fast page helps visitors, but a high speed score alone won't rank it. Here's what to focus on.",
     excerpt:
-      'How retrieval-augmented engines like Perplexity, ChatGPT Search, and Google AI Overviews evaluate source authority, entity clarity, and cross-domain consensus.',
-    topics: ['Entity SEO', 'LLM Retrieval', 'GEO'],
+      "A fast page helps visitors, but a high speed score alone won't rank it. Here's what to focus on.",
+    topics: ['SEO', 'Core Web Vitals', 'UX'],
     takeaway:
-      'Citation share depends on clear entity-attribute triples corroborated across independent trusted domains.',
-    image: '/src/assets/images/blog_entity_citations_1798614856999.jpg',
+      'Fix what frustrates real visitors first—aim for LCP ≤ 2.5s, INP ≤ 200ms, and CLS ≤ 0.1—then improve the content.',
+    image: '/src/assets/images/page_speed_core_web_vitals_seo_1798802005078.jpg',
     imageAlt:
-      'Interconnected translucent glass planes and dark architectural rods symbolizing entity knowledge graphs',
+      'Black stopwatch beside an open white notebook and glass lens illustrating page speed and Core Web Vitals balanced with useful SEO content',
     featured: true,
     sections: [
       {
-        heading: 'Why Retrieval Works Differently Than Classic Ranking',
+        heading: "Why a 100 score isn't the whole story",
         paragraphs: [
-          'Traditional search rewarded keyword alignment and link velocity pointing to a single URL. Generative answer engines work in two stages: they decompose a complex prompt into focused sub-questions, retrieve high-confidence passages, and synthesize an answer grounded in consensus.',
-          'When an article buries its core claim under three paragraphs of preamble, retrieval chunks miss the insight entirely. Pages that win consistent citations lead each subsection with a crisp, self-contained answer that makes sense even when lifted out of context.',
-        ],
-      },
-      {
-        heading: 'Implementation Checklist for Citation-Ready Pages',
-        paragraphs: [
-          'Treat every pillar essay as a structured reference document that both human practitioners and language models can verify rapidly.',
-        ],
-        bullets: [
-          'Open key subsections with a direct 35 to 50 word factual statement before expanding into nuance.',
-          'Tie every named concept, author, and organization together using explicit sameAs references inside JSON-LD.',
-          'Pair qualitative advice with reproducible benchmarks, concrete timeframes, or named test conditions.',
-          'Keep heading hierarchies strictly sequential so passage chunkers preserve parent-child context.',
-        ],
-      },
-      {
-        heading: 'Corroboration Beyond Your Own Domain',
-        paragraphs: [
-          'A single page asserting authority rarely convinces an answer engine on its own. External mentions in industry roundups, technical documentation, podcast transcripts, and open datasets reinforce the same entity-attribute relationships until your site becomes the natural primary source to cite.',
+          "It's easy to chase a score of 100. But Google's Core Web Vitals are only one part of ranking, and a fast page with a weak answer is still weak.",
+          'Check how real visitors experience your page. Aim for main content loading within 2.5 seconds (LCP), response to taps within 200 milliseconds (INP) and a layout shift score of 0.1 or less (CLS). Fix what frustrates people, then improve the content.',
         ],
       },
     ],
   },
   {
-    id: 'information-gain-architecture',
-    category: 'Content Strategy',
-    date: 'April 2025',
-    readTime: '5 min read',
-    title: 'Information Gain as a Moat Against Commodity AI Content',
+    id: 'domain-authority-explained',
+    category: 'SEO & AI Search',
+    date: 'January 2027',
+    readTime: '2 min read',
+    title: 'Domain Authority Is Not a Google Ranking Factor',
+    metaDescription:
+      "What Domain Authority measures, what it doesn't and how to use it sensibly.",
     excerpt:
-      'Why repeating consensus top-10 SERP outlines no longer compounds—and how first-hand testing and original frameworks build lasting organic visibility.',
-    topics: ['Information Gain', 'Editorial SEO', 'E-E-A-T'],
+      "What Domain Authority measures, what it doesn't and how to use it sensibly.",
+    topics: ['SEO', 'Domain Authority', 'Links'],
     takeaway:
-      'Search systems actively discount derivative summaries and reward documents that introduce net-new evidence.',
-    image: '/src/assets/images/blog_information_gain_1798614858228.jpg',
+      'Use DA only to compare link profiles—measure progress with clicks, enquiries, and rankings for searches that matter.',
+    image: '/src/assets/images/domain_authority_backlink_profile_seo_1798802006266.jpg',
     imageAlt:
-      'Minimalist flat-lay of crisp white cotton paper, matte black pen, and optical glass loupe',
+      'Interlocking black basalt and terracotta clay rings on a white stone plinth representing earned backlinks and Domain Authority',
     sections: [
       {
-        heading: 'The Convergence Problem in Modern SERPs',
+        heading: 'What DA measures—and what it doesn’t',
         paragraphs: [
-          'When every team builds briefs by summarizing the same top ten search results, every published article converges on identical subheadings, examples, and conclusions. Index quality filters are explicitly designed to detect and demote redundant synthesis.',
-          'The antidote is editorial patience: publish fewer pieces, but anchor each one in material that cannot be assembled by remixing existing ranking pages.',
-        ],
-      },
-      {
-        heading: 'Four Sources of Defensible Information Gain',
-        paragraphs: [
-          'Before drafting a new essay at AnasKoncepts, we verify that it contributes at least one of these verifiable assets.',
-        ],
-        bullets: [
-          'Empirical crawl or log-file observations drawn from real site migrations and audits.',
-          'Side-by-side teardowns comparing how Google AI Overviews, Perplexity, and ChatGPT cite the same query cluster.',
-          'Reusable technical artifacts such as schema templates, regex filters, or query classification matrices.',
-          'Clear counter-arguments backed by edge cases where conventional SEO checklists break down.',
-        ],
-      },
-      {
-        heading: 'Writing for Dual Readership',
-        paragraphs: [
-          'Original reporting does not require academic density. Short paragraphs, concrete verbs, and honest caveats about what did not work earn both human reader trust and repeat crawler priority.',
+          "Domain Authority is a score created by Moz. Google doesn't use it to rank pages.",
+          "It can help you compare your link profile with competitors', but a rising score doesn't guarantee more traffic. Watch clicks, enquiries and rankings for searches that matter. Links still count, so earn them with work worth referencing.",
         ],
       },
     ],
   },
   {
-    id: 'schema-jsonld-llm-playbook',
-    category: 'Technical SEO',
-    date: 'April 2025',
-    readTime: '7 min read',
-    title: 'Technical Schema Playbook for Machine-Readable Publishing',
-    excerpt:
-      'Designing interconnected @graph JSON-LD schemas, clean canonical hierarchies, and crawl-budget discipline for modern editorial hubs.',
-    topics: ['JSON-LD', 'Crawlability', 'Structured Data'],
+    id: 'ai-search-starts-with-seo',
+    category: 'SEO & AI Search',
+    date: 'January 2027',
+    readTime: '2 min read',
+    title: 'AI Search Still Starts with SEO',
+    metaDescription:
+      'Simple steps to help your pages get found in AI answers.',
+    excerpt: 'Simple steps to help your pages get found in AI answers.',
+    topics: ['AI Search', 'SEO', 'GEO'],
     takeaway:
-      'Connected @graph schemas eliminate ambiguity around authorship, topical scope, and canonical ownership.',
-    image: '/src/assets/images/blog_schema_playbook_1798614858860.jpg',
+      'Keep pages crawlable, answer clearly with first-hand experience, keep facts current, and track visibility in Search Console.',
+    image: '/src/assets/images/ai_search_fundamentals_seo_1798802008753.jpg',
     imageAlt:
-      'Structured modular grid of dark matte slate blocks and violet-tinted frosted glass dividers',
+      'Clear optical glass cube balanced on a solid dark slate block symbolizing AI search visibility built on strong SEO fundamentals',
     sections: [
       {
-        heading: 'Why Disconnected Snippets Leave Gaps',
+        heading: 'The fundamentals still apply',
         paragraphs: [
-          'Many publishing stacks drop separate Article, Breadcrumb, and Organization JSON-LD tags onto a page without linking them. Crawlers see isolated fragments instead of one coherent knowledge graph describing who wrote the work, which publication backs it, and which entities it analyzes.',
-          'Switching to a unified @graph array with stable @id URIs binds every node cleanly across your entire site.',
-        ],
-        codeSnippet: {
-          label: 'Unified @graph pattern',
-          code: `{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://anaskoncepts.com/#organization",
-      "name": "AnasKoncepts",
-      "url": "https://anaskoncepts.com"
-    },
-    {
-      "@type": "Article",
-      "@id": "https://anaskoncepts.com/essays/schema-playbook#article",
-      "headline": "Technical Schema Playbook for Publishing",
-      "publisher": { "@id": "https://anaskoncepts.com/#organization" },
-      "author": { "@id": "https://anaskoncepts.com/#author" }
-    }
-  ]
-}`,
-        },
-      },
-      {
-        heading: 'HTML Delivery and Crawler Hygiene',
-        paragraphs: [
-          'Structured data cannot rescue fragile rendering. Ensure primary prose, headings, and internal links exist directly in the initial HTML payload rather than waiting for client-only scripts.',
-        ],
-        bullets: [
-          'Keep key evergreen guides within three click depths of your homepage hub.',
-          'Audit rendered DOM output alongside raw source to confirm canonical tags never conflict.',
-          'Monitor server logs separately for Googlebot, Bingbot, and emerging AI retrieval agents.',
+          'AI search has new names such as GEO and AEO, but Google says optimising for its AI features is still SEO.',
+          'Make sure your pages can be crawled and indexed. Answer questions clearly, add your own experience and keep facts current. Then check Search Console to see which pages appear in AI answers. No step guarantees a mention.',
         ],
       },
     ],
   },
   {
-    id: 'measuring-ai-visibility',
-    category: 'AI Search (GEO)',
-    date: 'March 2025',
-    readTime: '5 min read',
-    title: 'Measuring Share of Model: Tracking Brand Presence in Answer Engines',
+    id: 'cost-per-lead-vs-lead-quality',
+    category: 'Paid Ads',
+    date: 'January 2027',
+    readTime: '2 min read',
+    title: "A Cheap Lead Isn't Always a Good Lead",
+    metaDescription:
+      'Why cost per lead alone can mislead you, and what to track with it.',
     excerpt:
-      'A practical framework for auditing prompt clusters, tracking referral traffic from AI surfaces, and connecting citations to reader and pipeline growth.',
-    topics: ['Analytics', 'Share of Voice', 'AI Overviews'],
+      'Why cost per lead alone can mislead you, and what to track with it.',
+    topics: ['Performance Marketing', 'Paid Ads', 'Lead Quality'],
     takeaway:
-      'Combine repeatable prompt-cluster citation sampling with AI-referrer and branded-search lift tracking.',
-    image: '/src/assets/images/blog_ai_visibility_1798614859133.jpg',
+      'Compare campaigns by cost per customer—not just cost per form—and share feedback between ads and sales every week.',
+    image: '/src/assets/images/cost_per_lead_vs_lead_quality_ads_1798802005827.jpg',
     imageAlt:
-      'Architectural white concrete louvers casting rhythmic shadow bands with subtle violet reflection',
+      'Pile of thin crumpled paper slips contrasted with one solid terracotta ceramic sphere illustrating lead quality over low cost per lead',
     sections: [
       {
-        heading: 'Moving Past Raw Click Volume',
+        heading: 'Look past cost per form',
         paragraphs: [
-          'Zero-click synthesis means many readers encounter your expertise inside an answer panel before ever visiting your site. Relying solely on non-branded organic clicks undercounts real brand exposure and misguides editorial prioritization.',
-        ],
-      },
-      {
-        heading: 'A Three-Layer Measurement Matrix',
-        paragraphs: [
-          'Pair qualitative citation checks with deterministic analytics views so monthly reviews remain grounded in observable data.',
-        ],
-        bullets: [
-          'Prompt sampling: run 30 to 50 representative commercial and informational prompts across engines on a fixed monthly schedule, logging citation presence and framing accuracy.',
-          'Referrer segmentation: group sessions arriving from chatgpt.com, perplexity.ai, and copilot.microsoft.com separately inside GA4 to track conversion behavior.',
-          'Branded search correlation: compare lifts in branded query impressions against newly published comparison guides and research essays.',
-        ],
-      },
-      {
-        heading: 'Prioritizing Pages Worth Updating',
-        paragraphs: [
-          'When an answer engine cites a competitor on a topic where your documentation is already deeper, the bottleneck is usually structural clarity or missing third-party corroboration—not total word count.',
+          'A campaign with a low cost per lead looks great until nobody answers the phone.',
+          'Follow each lead further: did they respond, book a visit and become a customer? Compare campaigns by cost per customer, not just cost per form. Share that feedback between your ads and sales teams every week.',
         ],
       },
     ],

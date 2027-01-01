@@ -166,6 +166,7 @@ export function InsightsSection({
                       src={post.image}
                       alt={post.imageAlt}
                       fallbackLabel={post.category}
+                      loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
                     />
                   </button>
