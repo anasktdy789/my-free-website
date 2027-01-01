@@ -246,7 +246,7 @@ export function ContactFooter() {
               href="#capabilities"
               className="hover:text-obsidian transition-colors"
             >
-              Capabilities
+              Topics
             </a>
             <a href="#about" className="hover:text-obsidian transition-colors">
               About

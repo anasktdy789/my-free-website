@@ -4,7 +4,7 @@ import { CONTACT } from '../data/content';
 
 const NAV_LINKS = [
   { href: '#insights', label: 'Insights' },
-  { href: '#capabilities', label: 'Capabilities' },
+  { href: '#capabilities', label: 'Topics' },
   { href: '#about', label: 'About' },
   { href: '#process', label: 'Process' },
 ];

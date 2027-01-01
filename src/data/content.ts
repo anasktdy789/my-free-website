@@ -212,54 +212,54 @@ export const HERO_METRICS: ProofMetric[] = [
 
 export const CAPABILITIES: CapabilityItem[] = [
   {
-    id: 'geo-strategy',
+    id: 'seo',
     index: '01.',
-    title: 'AI Search & GEO Strategy',
+    title: 'SEO',
     description:
-      'Positioning publications and SaaS brands inside ChatGPT Search, Perplexity, and Google AI Overviews through citation-ready formatting, explicit entity relationships, and corroborating evidence.',
-    deliverable: 'Prompt-cluster audit & citation roadmap',
+      'On-page, off-page and technical SEO, and the myths around them.',
+    deliverable: 'Keywords, content and links',
     colSpan: 'wide',
     iconKey: 'compass',
   },
   {
-    id: 'technical-seo',
+    id: 'ai-search',
     index: '02.',
-    title: 'Technical SEO Architecture',
+    title: 'AI Search',
     description:
-      'Eliminating crawl waste, Core Web Vitals bottlenecks, canonical conflicts, and JavaScript rendering gaps across growing content sites.',
-    deliverable: 'Crawl, DOM & performance diagnostics',
+      'How AI Overviews, AI Mode and tools like ChatGPT are changing discovery.',
+    deliverable: 'Visibility and clicks',
     colSpan: 'standard',
     iconKey: 'code',
   },
   {
-    id: 'structured-data',
+    id: 'performance-marketing',
     index: '03.',
-    title: 'Schema & Entity Graphs',
+    title: 'Performance Marketing',
     description:
-      'Unified JSON-LD @graph implementations linking Person, Organization, Article, and Service nodes via clean canonical @id URIs.',
-    deliverable: 'Validated JSON-LD architecture',
+      'What I learn from running paid campaigns and chasing better leads.',
+    deliverable: 'Meta Ads and Google Ads',
     colSpan: 'standard',
-    iconKey: 'layers',
+    iconKey: 'chart',
   },
   {
-    id: 'editorial-clusters',
+    id: 'content-and-video',
     index: '04.',
-    title: 'Editorial & Topical Clusters',
+    title: 'Content & Video',
     description:
-      'Research-driven essay outlines and pillar hubs built around original evidence and high Information Gain instead of recycled outlines.',
-    deliverable: 'Cluster map & editorial briefs',
+      'Ideas on writing, video and social content that people care about.',
+    deliverable: 'Blogs, reels and creatives',
     colSpan: 'standard',
     iconKey: 'file',
   },
   {
-    id: 'search-intelligence',
+    id: 'marketing-updates',
     index: '05.',
-    title: 'Search Intelligence & Attribution',
+    title: 'Marketing Updates',
     description:
-      'Connecting organic impressions, AI referral traffic, and prompt-cluster share of voice directly to qualified demand and readership.',
-    deliverable: 'Monthly visibility & attribution review',
+      'New features, platform changes and what I think they mean.',
+    deliverable: 'News and quick takes',
     colSpan: 'standard',
-    iconKey: 'chart',
+    iconKey: 'layers',
   },
 ];
 

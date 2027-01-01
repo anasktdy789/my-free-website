@@ -1,9 +1,9 @@
 import {
   BarChart3,
-  Code2,
-  Compass,
-  FileText,
-  Layers,
+  Globe,
+  Newspaper,
+  Search,
+  Video,
 } from 'lucide-react';
 import { CAPABILITIES, CapabilityItem } from '../data/content';
 
@@ -11,13 +11,13 @@ function CapabilityIcon({ iconKey }: { iconKey: CapabilityItem['iconKey'] }) {
   const iconProps = { size: 20, strokeWidth: 1.75, 'aria-hidden': true as const };
   switch (iconKey) {
     case 'compass':
-      return <Compass {...iconProps} />;
+      return <Search {...iconProps} />;
     case 'code':
-      return <Code2 {...iconProps} />;
+      return <Globe {...iconProps} />;
     case 'layers':
-      return <Layers {...iconProps} />;
+      return <Newspaper {...iconProps} />;
     case 'file':
-      return <FileText {...iconProps} />;
+      return <Video {...iconProps} />;
     case 'chart':
       return <BarChart3 {...iconProps} />;
   }
@@ -31,13 +31,13 @@ export function CapabilitiesBento() {
     >
       <div className="mx-auto max-w-[1200px] px-5 md:px-8">
         <div className="max-w-2xl mb-12">
-          <p className="text-sm font-medium text-brand mb-2">Capabilities</p>
+          <p className="text-sm font-medium text-brand mb-2">Topics</p>
           <h2 className="font-display text-[clamp(1.75rem,3.4vw,2.6rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-obsidian">
-            Where search engineering meets editorial craft
+            What I Write About
           </h2>
           <p className="mt-3 text-base text-ink-muted leading-relaxed">
-            Five focused disciplines spanning clean crawlable markup, connected
-            structured data, and high-information-gain publishing.
+            My main focus is SEO, AI search and performance marketing, plus
+            whatever else I&apos;m curious about.
           </p>
         </div>
 
@@ -98,7 +98,7 @@ export function CapabilitiesBento() {
                       : 'border-hairline text-ink-muted'
                   }`}
                 >
-                  <span>Deliverable</span>
+                  <span>Covers</span>
                   <span
                     className={
                       isWide ? 'text-white/90 text-right' : 'text-obsidian text-right'

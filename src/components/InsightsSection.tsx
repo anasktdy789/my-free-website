@@ -59,14 +59,13 @@ export function InsightsSection({
       <div className="mx-auto max-w-[1200px] px-5 md:px-8">
         <div className="max-w-2xl mb-10">
           <p className="text-sm font-medium text-brand mb-2">
-            Published Essays
+            From the Blog
           </p>
           <h2 className="font-display text-[clamp(1.75rem,3.4vw,2.6rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-obsidian">
-            SEO &amp; AI Search Research
+            My Takes on SEO, AI Search &amp; Ads
           </h2>
           <p className="mt-3 text-base text-ink-muted leading-relaxed">
-            Practical playbooks, crawl observations, and entity-first frameworks
-            written for publishers, founders, and search practitioners.
+            Thoughts, lessons and updates from my day-to-day marketing work.
           </p>
         </div>
 
